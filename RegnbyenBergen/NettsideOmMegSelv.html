@@ -1,0 +1,233 @@
+<html>
+    <head>
+        <title>Kristoffer Hope</title>
+        <style>
+            body {
+                margin: 0;
+                padding: 0;
+                background-color: rgb(165, 201, 232);
+            }
+
+            .Tittel-Container {
+                font-size: 100px;
+                padding-bottom: 12%;
+                color: black;
+                text-align: center;
+                text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+            }
+
+            .Banner-Container {
+                background-image: url(/Users/kristoffer/Downloads/IMG_6374.jpeg);
+                background-size: cover;
+                background-position: center;
+                background-repeat: no-repeat;
+                height: auto;
+                text-align: center;
+                border: 10px solid black;
+                border-width: 10px;
+            }
+
+            .Hovedmeny {
+                background-color: #333;
+                padding: 15px 0;
+                text-align: center;
+            }
+
+            .Hovedmeny ul {
+                list-style-type: none;
+                margin: 0;
+                padding: 0;
+                display: flex;
+                justify-content: center;
+                gap: 40px;
+            }
+
+            .Hovedmeny li a {
+                text-decoration: none;
+                color: white;
+                font-size: 1.2em;
+                font-weight: bold;
+                padding: 10px 15px;
+                transition: background-color 0.3s;
+            }
+
+            .Hovedmeny li a:hover {
+                background-color: #555;
+                border-radius: 5px;
+            }
+
+            .Forside {
+                background-color: rgb(170, 170, 170);
+                max-width: 900px;
+                width: 90%;
+                margin: 40px auto;
+                padding: 30px;
+                border-radius: 8px;
+                text-align: center;
+            }
+
+            .Forside h1 {
+                font-size: xx-large;
+                text-align: center;
+            }
+
+            .Forside p {
+                font-size: x-large;
+                text-align: center;
+            }
+
+            .om-meg-seksjon{
+                background-color: rgb(170, 170, 170);
+                max-width: 900px;
+                width: 90%;
+                margin: 40px auto;
+                padding: 30px;
+                border-radius: 8px;
+                text-align: center;
+            }
+
+            .om-meg-seksjon .Innhold-liste{
+                padding: 0;
+                margin: 0;
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                list-style-position: inside;
+            }
+
+            .om-meg-seksjon h2 {
+                font-size: xx-large;
+            }
+
+            .om-meg-seksjon li {
+                font-size: x-large;
+            }
+
+            .om-meg-seksjon .Bilde {
+                width: 450px;
+                height: 500px;
+            }
+
+            .interesse-seksjonen {
+                background-color: rgb(170, 170, 170);
+                max-width: 900px;
+                width: 90%;
+                margin: 40px auto;
+                padding: 30px;
+                border-radius: 8px;
+                text-align: center;
+            }
+
+            .interesse-seksjonen h2 {
+                font-size: xx-large;
+            }
+
+            .tabell {
+                padding: 0;
+                margin: 0;
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                list-style-position: inside;
+                border-collapse: collapse;
+                margin-left: auto;
+                margin-right: auto;
+                width: 80%;
+            }
+
+            .tabell th, .tabell td {
+                border: 1px solid black;
+                padding: 8px;
+                text-align: center;
+            }
+
+            .tabell td:first-child {
+                text-align: left;
+                font-weight: bold;
+            }
+
+            .historie-seksjon {
+                background-color: rgb(170, 170, 170);
+                max-width: 900px;
+                width: 90%;
+                margin: 40px auto;
+                padding: 30px;
+                border-radius: 8px;
+                text-align: center;
+            }
+
+            .historie-seksjon h2 {
+                font-size: xx-large;
+            }
+
+            .historien {
+                font-size: x-large;
+                font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+                font-family: cursive;
+            }
+        </style>
+    </head>
+    <body>
+
+        <div class="Banner-Container">
+            <h1 class="Tittel-Container">Kristoffer Hope</h1>
+        </div>
+
+        <nav class="Hovedmeny">
+            <ul>
+                <li><a href="#om_meg">Om Meg</a></li>
+                <li><a href="#interesser">Interesser</a></li>
+                <li><a href="#historie">Historie</a></li>
+            </ul>
+        </nav>
+
+        <div class="Forside">
+            <h1>Velkommen til en vidunderlig nettsiden om meg!</h1>
+            <p>Kos deg med all den fantastiske informasjonen du finner her!</p>
+        </div>
+
+        <section id="om_meg" class="om-meg-seksjon">
+            <h2>Litt informasjon om meg:</h2>
+            <ol class="Innhold-liste">
+                <li>Jeg er fallskjermhopper</li>
+                <li>Jeg studerer informasjonsteknologi på HVL</li>
+                <li>Pizza er ganske digg</li>
+                <li>Har kjøpt en grooov tv</li>
+            </ol>
+            <h2>Her er et fint bilde av meg:</h2>
+            <img class="Bilde" src="/Users/kristoffer/Downloads/IMG_4028.png">
+        </section>
+
+        <section id="interesser" class="interesse-seksjonen">
+            <h2>Mine interesser</h2>
+            <table class="tabell">
+                <tr>
+                    <th>Interesse</th><th>Liker</th><th>Liker veldig</th><th>Liker ekstremt</th>
+                </tr>
+                <tr>
+                    <td>Fallskjerm</td><td>X</td><td></td><td></td>
+                </tr>
+                <tr>
+                    <td>Pizza</td><td></td><td></td><td>X</td>
+                </tr>
+                <tr>
+                    <td>Mat generelt</td><td></td><td></td><td>X</td>
+                </tr>
+                <tr>
+                    <td>Paragliding</td><td></td><td></td><td>X</td>
+                </tr>
+            </table>
+        </section>
+
+        <section id="historie" class="historie-seksjon">
+            <h2>Her er en veldig fin historie om meg:</h2>
+            <p class="historien">Det var en gang en gutt som het Kristoffer. Ikke en vanlig gutt, men en med et hjerte like gammelt som fjellene og en nysgjerrighet så vid som havet. Kristoffer hadde imidlertid valgt å kanalisere denne episke ånden inn i studiene ved Høgskulen på Vestlandet (HVL) i Bergen, en by som krevde en helt spesiell type heltemot.
+                Alle hans medstudenter klaget over det evige regnet. De sa at byen kun var fukt og mørke. Men Kristoffer, i sin egen lille leilighet i et borettslag som klamret seg til en av byens syv fjell, hørte en svak, dyp tone i luften hver gang tåken lettet over Damsgårdssundet. Han visste at det lå noe mer bak klisjeen.
+                En dag, da han skulle forberede seg til en eksamen i datateknologi og trengte den sjeldne, syngende krystallen kalt "Lyssteiner" (også kjent som "perfekt strømforbindelse"), tok han en avgjørelse. Med bare en utslitt ryggsekk fylt med pensumbøker og en liten lommelykt, begynte han klatringen, ikke opp Ildberget, men gjennom systemet av Bybaner og busser til HVL Campus Kronstad. Klatringen var et mareritt av forsinkelser og gjennomvåte notater.
+                Da han endelig brøt igjennom til toppen av lesesalen, fant han ikke en mørk hule, men et massivt arkivrom dekket av eldgamle symboler (formler). Han la hånden på pulten, og den svake tonen han hadde hørt i årevis ble til en mektig, vibrerende sang av innsikt. Midt i rommet, badet i et blått, eterisk lys fra skjermen, lå "Lyssteiner", den perfekte løsningen på programmeringsproblemet. Han rørte ved koden, og følte en urgammel visdom strømme inn. Han hadde funnet det studentene hadde glemt.
+                Kristoffer kom tilbake til leiligheten sin, våt og utslitt, men med øyne som skinte av kunnskap. Han sa ingenting om Lyssteiner (den feilfrie koden), men folk merket det. Tonen han hadde hørt, bar han nå i seg. Han ble ikke bare en flink student, men en som forstod at det episke ikke ligger i å unnslippe regnet, men i å mestre hverdagen i det. Han var Bergens usagte helt, gutten som besteg HVL og bragte hjem den episke sannheten om hva som virkelig lå gjemt i en god kopp kaffe og tørr sokker.
+            </p>
+        </section>
+
+    </body>
+</html>
